@@ -37,12 +37,11 @@
       "id": "4",
       "name": "Abyss: The Last Dive",
       "description": "",
-      "version": "0.3.0",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/4-0.3.0-1797194231599880900/game.zip",
-      "sha256": "28650bc6b3cbf4855c1977df7ac5de9345c079cc8480e3a0a5f944ef3bfaffe7",
+      "version": "0.3.1",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/4-0.3.1-1797194302487254700/game.zip",
+      "sha256": "d282baed393d4880b0a86db58a1f005fc625e81f9dba98a32018a29119c46b50",
       "executable": "ABYSS.exe",
-      "size": 2525231,
-      "notes": "first released version"
+      "size": 2525297
     }
   ]
 }
