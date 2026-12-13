@@ -10,6 +10,17 @@
       "executable": "HOLLOW.exe",
       "size": 2545051,
       "notes": "hey"
+    },
+    {
+      "id": "1",
+      "name": "HOLLOW.",
+      "description": "horror tag game",
+      "version": "0.4.1",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/1-0.4.1-1797175427122360200/game.zip",
+      "sha256": "b931eb5d5219c3d9847478ee2a2a918c9e19cfa3dfb85658d4491169a9e0626b",
+      "executable": "HOLLOW.exe",
+      "size": 2545051,
+      "notes": "added gay people"
     }
   ]
 }
