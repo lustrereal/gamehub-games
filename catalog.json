@@ -32,6 +32,17 @@
       "executable": "CandyLand.exe",
       "size": 104818774,
       "banner": "https://media.discordapp.net/attachments/1558865510660186222/1581740452468752394/b2687cfc-c739-4279-875c-5fca656592c2.png?ex=6b203617\u0026is=6b1ee497\u0026hm=dd84098c92b7e0f2099015d2a81d9e19b8ebf637ab9dfe6a8121f4e06cf69686\u0026format=webp\u0026quality=lossless"
+    },
+    {
+      "id": "4",
+      "name": "Abyss: The Last Dive",
+      "description": "",
+      "version": "0.3.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/4-0.3.0-1797194231599880900/game.zip",
+      "sha256": "28650bc6b3cbf4855c1977df7ac5de9345c079cc8480e3a0a5f944ef3bfaffe7",
+      "executable": "ABYSS.exe",
+      "size": 2525231,
+      "notes": "first released version"
     }
   ]
 }
