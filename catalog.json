@@ -15,11 +15,11 @@
       "id": "2",
       "name": "RiftedRivals",
       "description": "smash",
-      "version": "0.21",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/2-0.21-1797204467545439000/game.zip",
-      "sha256": "bdd6efa55f8f961c486dab24618263fdbc4a00e3c6ae9181132ecc5facab70ed",
+      "version": "0.21.1",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/2-0.21.1-1797205431362265200/game.zip",
+      "sha256": "7e18c79ecc76a6cf66810985414d7a40de700846990f8d3cf79bce2f58e2e93b",
       "executable": "RiftRivals.exe",
-      "size": 16543277
+      "size": 16550861
     },
     {
       "id": "3",
