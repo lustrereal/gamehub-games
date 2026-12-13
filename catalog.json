@@ -26,13 +26,12 @@
       "id": "3",
       "name": "Candy Land",
       "description": "",
-      "version": "0.6.0",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/3-0.6.0-1797191411978099300/game.zip",
-      "sha256": "58336ef8b1921b48209306c29bb6f37df0280889877ba37dca89e02828838b3e",
+      "version": "0.8.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/3-0.8.0-1797192137398062400/game.zip",
+      "sha256": "b42969501f60385dd038263e1e812f1be364397b0a673fa0f91800f92f37af4d",
       "executable": "CandyLand.exe",
-      "size": 58990235,
-      "banner": "https://media.discordapp.net/attachments/1558865510660186222/1581740452468752394/b2687cfc-c739-4279-875c-5fca656592c2.png?ex=6b203617\u0026is=6b1ee497\u0026hm=dd84098c92b7e0f2099015d2a81d9e19b8ebf637ab9dfe6a8121f4e06cf69686\u0026format=webp\u0026quality=lossless",
-      "notes": "more music"
+      "size": 104818774,
+      "banner": "https://media.discordapp.net/attachments/1558865510660186222/1581740452468752394/b2687cfc-c739-4279-875c-5fca656592c2.png?ex=6b203617\u0026is=6b1ee497\u0026hm=dd84098c92b7e0f2099015d2a81d9e19b8ebf637ab9dfe6a8121f4e06cf69686\u0026format=webp\u0026quality=lossless"
     }
   ]
 }
