@@ -52,6 +52,16 @@
       "sha256": "c77e000c31f8b921f9de343f7a8c1ae78d8c4576c1de1d49b98ab60507c4501a",
       "executable": "ClockworkFrontier.exe",
       "size": 2522960
+    },
+    {
+      "id": "6",
+      "name": "Hide or Hunt",
+      "description": "",
+      "version": "0.1.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/6-0.1.0-1797196681973466900/game.zip",
+      "sha256": "23711b833355fb9adc2034413e25c167e5c8ca76f609538a751e0defa067436b",
+      "executable": "HideOrHunt.exe",
+      "size": 2494034
     }
   ]
 }
