@@ -4,12 +4,12 @@
       "id": "123",
       "name": "Hollow.",
       "description": "hollow",
-      "version": "0.4.1",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/123-0.4.1-1797175220992533700/game.zip",
-      "sha256": "b931eb5d5219c3d9847478ee2a2a918c9e19cfa3dfb85658d4491169a9e0626b",
+      "version": "0.4.3",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/123-0.4.3-1797175675848177700/game.zip",
+      "sha256": "4dc98e563c8888bd3fbd712efeeee68afe6528fd73e77dcfcfa084b6f5647787",
       "executable": "HOLLOW.exe",
-      "size": 2545051,
-      "notes": "hey"
+      "size": 2545432,
+      "notes": "added more gays"
     },
     {
       "id": "1",
