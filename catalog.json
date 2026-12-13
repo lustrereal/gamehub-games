@@ -4,12 +4,12 @@
       "id": "1",
       "name": "HOLLOW.",
       "description": "Hollow is a multiplayer horror tag game, thats it",
-      "version": "0.9.0",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/1-0.9.0-1797178225657429200/game.zip",
-      "sha256": "e52fc2e3d7beec8ca9d1181c25551a541bd2c3d7e0af9198f59e0205680e49e9",
+      "version": "0.10.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/1-0.10.0-1797178430492032500/game.zip",
+      "sha256": "905f6825b23dba8503eaea30a4d0139f440a46793bf5d71acefb96a0afa295a3",
       "executable": "HOLLOW.exe",
-      "size": 2552433,
-      "notes": "added backrooms, overhead chat, and cafe"
+      "size": 2553644,
+      "notes": "added drinks and chairs to cafe"
     },
     {
       "id": "2",
