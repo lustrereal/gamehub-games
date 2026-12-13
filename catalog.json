@@ -72,6 +72,16 @@
       "sha256": "74308e328669cbdcf883bc5a5d42b9f1bd459e61860d9b662a7d5759f5c83e56",
       "executable": "NeonCoast.exe",
       "size": 2499421
+    },
+    {
+      "id": "8",
+      "name": "Everlight",
+      "description": "",
+      "version": "0.1.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/8-0.1.0-1797198358845655500/game.zip",
+      "sha256": "3674408e501c7b2638ff8203d8b65abc108186c92d2547a270109ef76b839774",
+      "executable": "Everlight.exe",
+      "size": 2497409
     }
   ]
 }
