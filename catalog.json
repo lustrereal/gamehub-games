@@ -62,6 +62,16 @@
       "sha256": "e7b5f5642a659ed8071e6290224972ea53c76662c117132841718e115898e18c",
       "executable": "HideOrHunt.exe",
       "size": 2494213
+    },
+    {
+      "id": "7",
+      "name": "Great Thievery Automation 6",
+      "description": "",
+      "version": "0.1.2",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/7-0.1.2-1797197786456740600/game.zip",
+      "sha256": "2993ac579567d8483dd92647b9c685b4b2e4cda5341f811e250d9ee5c7a82e15",
+      "executable": "NeonCoast.exe",
+      "size": 2498842
     }
   ]
 }
