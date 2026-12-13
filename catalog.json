@@ -10,6 +10,17 @@
       "executable": "HOLLOW.exe",
       "size": 2527463,
       "notes": "added lego"
+    },
+    {
+      "id": "2",
+      "name": "RiftedRivals",
+      "description": "smash",
+      "version": "0.20",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/2-0.20-1797176388947188800/game.zip",
+      "sha256": "9256f142a152b248f85bd4de4e31390cc9091e5d1a124b1c1a3120fe1703937c",
+      "executable": "RiftRivals.exe",
+      "size": 24387792,
+      "notes": "added lego 2"
     }
   ]
 }
