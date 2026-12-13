@@ -57,11 +57,11 @@
       "id": "6",
       "name": "Hide or Hunt",
       "description": "",
-      "version": "0.1.1",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/6-0.1.1-1797196739050586200/game.zip",
-      "sha256": "4fe060cd0e4bb75f3bd65aac6ef1d950ccd4af8265da20a6c03975cda04eb26b",
+      "version": "0.1.2",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/6-0.1.2-1797196853813892300/game.zip",
+      "sha256": "e7b5f5642a659ed8071e6290224972ea53c76662c117132841718e115898e18c",
       "executable": "HideOrHunt.exe",
-      "size": 2494227
+      "size": 2494213
     }
   ]
 }
