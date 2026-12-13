@@ -82,6 +82,16 @@
       "sha256": "3674408e501c7b2638ff8203d8b65abc108186c92d2547a270109ef76b839774",
       "executable": "Everlight.exe",
       "size": 2497409
+    },
+    {
+      "id": "9",
+      "name": "ASHEN LACE",
+      "description": "",
+      "version": "0.1.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/9-0.1.0-1797199380966674000/game.zip",
+      "sha256": "aa430db7e774052c03ef23d69e66c65bde56f013e7c32090dcd12c1ecca38d68",
+      "executable": "AshenLace.exe",
+      "size": 2498261
     }
   ]
 }
