@@ -1,3 +1,15 @@
 {
-  "games": []
+  "games": [
+    {
+      "id": "1",
+      "name": "HOLLOW.",
+      "description": "Hollow is a multiplayer horror tag game, thats it",
+      "version": "0.5.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/1-0.5.0-1797176232201908300/game.zip",
+      "sha256": "6c3c4cc08c5ee79df25e61e7017c03b8d1648ea9977897eaa0b34d1fc77dc61d",
+      "executable": "HOLLOW.exe",
+      "size": 2527463,
+      "notes": "added lego"
+    }
+  ]
 }
