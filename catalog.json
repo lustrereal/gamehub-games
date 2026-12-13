@@ -42,6 +42,17 @@
       "sha256": "dea097353caa42ceba1e3f112d7f2b7aac9d568761c36036f79cf666983f4676",
       "executable": "ABYSS.exe",
       "size": 2531070
+    },
+    {
+      "id": "5",
+      "name": "CLOCKWORK FRONTIER",
+      "description": "ssadasd",
+      "version": "0.1.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/5-0.1.0-1797195900317479000/game.zip",
+      "sha256": "911475df28b28bc4c22c9ccc8210e1cbb087f961b000b62d395c7c68f10fef51",
+      "executable": "ClockworkFrontier.exe",
+      "size": 2514794,
+      "notes": "asd"
     }
   ]
 }
