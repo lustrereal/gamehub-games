@@ -76,11 +76,11 @@
       "id": "8",
       "name": "Everlight",
       "description": "",
-      "version": "0.1.2",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/8-0.1.2-1797200446981542100/game.zip",
-      "sha256": "38fe211fb608b0293c9d46cbe5e8236da104d1e05a8eb261258cdea3054fc998",
+      "version": "0.1.3",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/8-0.1.3-1797291385154624000/game.zip",
+      "sha256": "740aec8f80a8dddf50691e163f935232abc623f05a3aa34c6dfedb1bc40ae9b4",
       "executable": "Everlight.exe",
-      "size": 2760355
+      "size": 3433425
     },
     {
       "id": "9",
