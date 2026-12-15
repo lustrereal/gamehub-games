@@ -91,6 +91,16 @@
       "sha256": "aa430db7e774052c03ef23d69e66c65bde56f013e7c32090dcd12c1ecca38d68",
       "executable": "AshenLace.exe",
       "size": 2498261
+    },
+    {
+      "id": "10",
+      "name": "Lumen Social",
+      "description": "",
+      "version": "0.5.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/10-0.5.0-1797373025273830900/game.zip",
+      "sha256": "fdffadeb7063e6712ae73b9dfac29afb0b5a260e038ee2ba8d70f0ae69f17f3f",
+      "executable": "LumenSocial-GameHub.exe",
+      "size": 43708227
     }
   ]
 }
