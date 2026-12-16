@@ -96,11 +96,11 @@
       "id": "10",
       "name": "Lumen Social",
       "description": "",
-      "version": "0.5.0",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/10-0.5.0-1797373025273830900/game.zip",
-      "sha256": "fdffadeb7063e6712ae73b9dfac29afb0b5a260e038ee2ba8d70f0ae69f17f3f",
+      "version": "0.6.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/10-0.6.0-1797384078728433600/game.zip",
+      "sha256": "838c97bfc642c7cdadedb3fb496afd337ce084a54796278b36b9f40f2144adf3",
       "executable": "LumenSocial-GameHub.exe",
-      "size": 43708227
+      "size": 43754846
     }
   ]
 }
