@@ -94,13 +94,13 @@
     },
     {
       "id": "10",
-      "name": "Lumen Social",
+      "name": "Kove",
       "description": "",
-      "version": "0.6.0",
-      "url": "https://github.com/lustrereal/gamehub-games/releases/download/10-0.6.0-1797384078728433600/game.zip",
-      "sha256": "838c97bfc642c7cdadedb3fb496afd337ce084a54796278b36b9f40f2144adf3",
-      "executable": "LumenSocial-GameHub.exe",
-      "size": 43754846
+      "version": "0.9.0",
+      "url": "https://github.com/lustrereal/gamehub-games/releases/download/10-0.9.0-1797467121888941600/game.zip",
+      "sha256": "7e1173a329d6eb2a5a9e6b6e5eb98ac6eb2ff14c6c2aa45d1797d5229c014b0c",
+      "executable": "Kove.exe",
+      "size": 132170
     }
   ]
 }
